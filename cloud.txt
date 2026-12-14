@@ -1,0 +1,6 @@
+-r requirements.txt
+langchain-openai>=0.3.30,<0.4
+redis>=5,<7
+ragas==0.3.9
+langchain<1
+langchain-community<0.4
