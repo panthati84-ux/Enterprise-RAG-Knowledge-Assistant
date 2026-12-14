@@ -1,0 +1,8 @@
+[
+["Remote Work Policy","HR policy","Employees may work remotely up to three days per week with manager approval. Submit your preferred remote work schedule in the People portal at least five business days before it starts."],
+["Incident Response SOP","Operations","For a P1 incident, page the on-call engineer immediately. Open a response channel, assign an incident commander and post the first status update within 15 minutes. Repeat updates every 30 minutes until recovery."],
+["VPN Setup Guide","IT manual","To connect to the VPN, install Secure Connect from the company software center. Select the Corporate profile, sign in with your work email and approve the MFA prompt. Contact IT if the profile is missing."],
+["Travel & Expenses","Finance","Submit an expense report within 30 days of travel. Attach itemized receipts for expenses of $25 or more and include the business purpose for each purchase."],
+["Employee Handbook","HR policy","Full-time employees receive 20 paid vacation days each year. Request time off in the People portal at least two weeks in advance."],
+["Release Checklist","Engineering","Before a production deployment, confirm passing integration tests, obtain peer approval and document a rollback plan. After release, monitor error rates for 30 minutes."]
+]
